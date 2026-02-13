@@ -1,0 +1,139 @@
+header{
+    background-color: beige;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    box-shadow: 0px 25px 4px blue;
+    border: solid blue;
+}
+body{
+    background-color: beige; 
+    
+}
+
+ol li{
+    text-align: center;
+    font-size: 1.3em;
+    font-family: algerian;
+}
+h2{
+    color: blue;
+    text-decoration: underline;
+    text-align: center;
+}
+p img{
+    height:310px ;
+    width: 550px;
+    margin-right: 38px;
+    border-radius: 15px;
+    
+}
+#baniere{
+    margin-top: 27px;
+    margin-bottom: 25px;
+    height: 500px;
+    border: solid darkgoldenrod;
+    background: url("image/arriere\ plan.jpg");
+    position: relative;
+    box-shadow: 13px 15px 15px darkgoldenrod;
+    color: white;
+    text-align: center;
+    font-size: 1.3em;
+}
+ article h1{
+    text-align: center;
+    color: blue ;
+    text-decoration: underline;
+    font-size: 2em;
+}
+aside h1{
+    text-align: center;
+    color: blue;
+    text-decoration: underline;
+    font-size: 2em;
+}
+article,aside{
+    font-size: 1.3em;
+}
+#entete{
+    display: flex;
+    flex-direction: column;
+}
+#logo img{
+    width: 193px;
+    height: 64%;
+    flex-direction: row;
+}
+#corps{
+    margin: auto;
+    width: 85%;
+}
+nav a, section h1{
+    font-weight: normal;
+    text-transform: uppercase;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+}
+nav a{
+    font-size: 1.3em;
+    text-decoration: none;
+    padding-bottom: 5px;
+    color: blue;
+}
+nav li{
+    margin-right: 40px;
+    margin-bottom: 40px;
+    margin-left: 40px;
+}
+section{
+    display: flex;
+    margin-bottom: 23px;
+    border-bottom: outset 5px darkgoldenrod;
+     font-size: 19px;
+}
+#illustration img{
+    width: 190px;
+    height: 65%;
+    text-align: center;
+    margin-right: 30px;
+}
+article,aside{
+    text-align: justify;
+}
+article{
+    margin-right:20px ;
+}
+aside{
+    background-color: darkgoldenrod;
+    color: blue;
+    position: relative;
+    
+    
+}
+#illustration,#reseau, #partenaire,aside h1 {
+    text-align: center;
+}
+#reseau img{
+    width: 30px;
+    height: 30px;
+    
+}
+footer{
+    display: flex;
+}
+#message{
+    width: 35%;
+}
+#page{
+    width: 35%;
+}
+#partenaire{
+    width: 30%;
+    
+}
+#page img{
+    width: 50px;
+    height: 50px;
+}
